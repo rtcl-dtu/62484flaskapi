@@ -11,6 +11,6 @@ venv/
 ENV/ 
 env.bak/ 
 venv.bak/
-
+*_old.py
 # the virtual environment
 62484_python/
