@@ -37,7 +37,7 @@ def process():
     data_out = signal_processing_function(data_in)
     #return(jsonify(data=1, status=200, mimetype='application/json'))
     #print(jsonify(ekg_filtered=data_out, status=202, mimetype='application/json'))
-    return(jsonify(ekg_filtered=data_out, status=202, mimetype='application/json'))
+    return(jsonify(dataout=data_out, status=202, mimetype='application/json'))
 
 
 
